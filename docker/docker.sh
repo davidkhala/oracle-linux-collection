@@ -10,6 +10,7 @@ uninstall() {
 }
 login-OCR() {
     # login to Oracle Container Registry
-    docker login container-registry.oracle.com
+    curl https://raw.githubusercontent.com/davidkhala/docker-manager/refs/heads/master/cli/bash/login.sh | bash -s ocr
+    
 }
 $@
